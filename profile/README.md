@@ -18,6 +18,32 @@ claude mcp add --transport http zumpo https://api.zumpo.io/mcp
 
 ---
 
+### Official SDKs & CLI (MIT)
+
+| Language / Surface | Repository | Install |
+| --- | --- | --- |
+| **TypeScript / Node.js** | [`Zumpo/zumpo-sdk-ts`](https://github.com/Zumpo/zumpo-sdk-ts) | `npm install @zumpo/sdk` |
+| **Python** (Sync & Async) | [`Zumpo/zumpo-python`](https://github.com/Zumpo/zumpo-python) | `pip install zumpo` |
+| **Go** (Zero-Dependency) | [`Zumpo/zumpo-go`](https://github.com/Zumpo/zumpo-go) | `go get github.com/Zumpo/zumpo-go` |
+| **Rust** (Async `reqwest`) | [`Zumpo/zumpo-rs`](https://github.com/Zumpo/zumpo-rs) | `cargo add --git https://github.com/Zumpo/zumpo-rs` |
+| **PHP 8.2+ & Laravel** | [`Zumpo/zumpo-php`](https://github.com/Zumpo/zumpo-php) | Composer (`zumpo/zumpo-php`) |
+| **Developer CLI** | [`Zumpo/zumpo-cli`](https://github.com/Zumpo/zumpo-cli) | `npm install -g @zumpo/cli` |
+
+---
+
+### Ecosystem Integrations & Automation (MIT)
+
+| Repository | Description |
+| --- | --- |
+| [`Zumpo/zumpo-tracking`](https://github.com/Zumpo/zumpo-tracking) | First-party Next.js `/zt` CAPI proxy & browser + server `event_id` deduplication (`@zumpo/tracking`) |
+| [`Zumpo/chat-sdk-adapter`](https://github.com/Zumpo/chat-sdk-adapter) | Official Zumpo adapter for Vercel Chat SDK (`@zumpo/chat-sdk-adapter`) |
+| [`Zumpo/n8n-nodes-zumpo`](https://github.com/Zumpo/n8n-nodes-zumpo) | Official n8n Community Node (`n8n-nodes-zumpo`) |
+| [`Zumpo/n8n-workflows`](https://github.com/Zumpo/n8n-workflows) | 30 ready-to-import n8n workflow `.json` templates for publishing, Comment-to-DM, ROAS alerts, CAPI & CRM |
+| [`Zumpo/release-announcer-action`](https://github.com/Zumpo/release-announcer-action) | GitHub Action (`uses: Zumpo/release-announcer-action@v1`) to auto-announce releases across social channels |
+| [`Zumpo/agent-skills`](https://github.com/Zumpo/agent-skills) | Official Agent Skills (`SKILL.md`) for Claude Code, Cursor, Codex & Copilot (`npx skills add Zumpo/agent-skills`) |
+
+---
+
 ### Open-Source Starters & SaaS Alternatives (MIT)
 
 | Repository | What It Replaces / Solves |
@@ -30,25 +56,15 @@ claude mcp add --transport http zumpo https://api.zumpo.io/mcp
 
 ---
 
-### Developer Utilities, Datasets & Automation (MIT)
+### Developer Utilities & Datasets (MIT)
 
 | Repository | Description |
 | --- | --- |
-| [`Zumpo/n8n-workflows`](https://github.com/Zumpo/n8n-workflows) | 30 ready-to-import n8n workflow `.json` templates for publishing, Comment-to-DM, ROAS alerts, CAPI & CRM sync |
 | [`Zumpo/social-media-specs`](https://github.com/Zumpo/social-media-specs) | Zero-dependency 2026 social media character, media & X link-tax specs (`JSON` + TypeScript validator across 17 platforms) |
 | [`Zumpo/capi-audit-cli`](https://github.com/Zumpo/capi-audit-cli) | Zero-dependency CLI & GitHub Action auditing Meta/GA4/TikTok pixels, `/zt` proxies, Consent Mode v2 & ad-blocker signal loss |
 | [`Zumpo/webhook-samples`](https://github.com/Zumpo/webhook-samples) | Production HMAC-SHA256 webhook signature & replay verification in Next.js, Express, Cloudflare Workers, Python FastAPI & Go (19 golden vectors) |
-| [`Zumpo/agent-skills`](https://github.com/Zumpo/agent-skills) | Official Agent Skills (`SKILL.md`) for Claude Code, Cursor, Codex & Copilot (`npx skills add Zumpo/agent-skills`) |
 | [`Zumpo/platform-api-sunsets`](https://github.com/Zumpo/platform-api-sunsets) | Machine-readable JSON & subscribable `.ics` calendar tracking 2026-2028 Social, Ads, Messaging & Commerce API sunsets |
 
 ---
-
-### Published npm Packages
-
-- [`@zumpo/sdk`](https://www.npmjs.com/package/@zumpo/sdk) — Typed TypeScript / Node.js SDK covering 1,661+ OpenAPI operations
-- [`@zumpo/cli`](https://www.npmjs.com/package/@zumpo/cli) — Developer CLI for publishing, media uploads, analytics & webhooks
-- [`@zumpo/tracking`](https://www.npmjs.com/package/@zumpo/tracking) — First-party Next.js `/zt` proxy & browser/server CAPI deduplication
-- [`@zumpo/chat-sdk-adapter`](https://www.npmjs.com/package/@zumpo/chat-sdk-adapter) — Official Zumpo adapter for Vercel Chat SDK (`chat-sdk.dev`)
-- [`n8n-nodes-zumpo`](https://www.npmjs.com/package/n8n-nodes-zumpo) — Community node for n8n workflows
 
 > **Free tier:** Your first 2 connected accounts are free permanently (no credit card required). Live X (Twitter) publishing is billed separately at pass-through rates.
