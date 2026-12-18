@@ -48,6 +48,7 @@ claude mcp add --transport http zumpo https://api.zumpo.io/mcp
 
 | Repository | What It Replaces / Solves |
 | --- | --- |
+| [`Zumpo/unified-inbox-starter`](https://github.com/Zumpo/unified-inbox-starter) | Open-source **Front / Intercom** alternative in Next.js 15 — 3-pane shared inbox for Instagram DMs & comments, WhatsApp CTWA, Telegram, Messenger & Google Reviews |
 | [`Zumpo/open-buffer`](https://github.com/Zumpo/open-buffer) | Lightweight self-hosted **Buffer / Typefully** alternative in Next.js App Router — 1-click Vercel deploy, queues & X 13.3x link-tax guard |
 | [`Zumpo/manychat-alternative-nextjs`](https://github.com/Zumpo/manychat-alternative-nextjs) | Open-source **ManyChat** alternative — Instagram Comment-to-DM, Click-to-WhatsApp (`ctwa_clid`) attribution & CRM sync |
 | [`Zumpo/ads-to-postgres`](https://github.com/Zumpo/ads-to-postgres) | Open-source **Supermetrics / Fivetran** alternative — daily Meta, Google, TikTok, LinkedIn, Pinterest & Reddit Ads ETL to PostgreSQL/Supabase |
@@ -64,6 +65,7 @@ claude mcp add --transport http zumpo https://api.zumpo.io/mcp
 | [`Zumpo/capi-audit-cli`](https://github.com/Zumpo/capi-audit-cli) | Zero-dependency CLI & GitHub Action auditing Meta/GA4/TikTok pixels, `/zt` proxies, Consent Mode v2 & ad-blocker signal loss |
 | [`Zumpo/webhook-samples`](https://github.com/Zumpo/webhook-samples) | Production HMAC-SHA256 webhook signature & replay verification in Next.js, Express, Cloudflare Workers, Python FastAPI & Go (19 golden vectors) |
 | [`Zumpo/platform-api-sunsets`](https://github.com/Zumpo/platform-api-sunsets) | Machine-readable JSON & subscribable `.ics` calendar tracking 2026-2028 Social, Ads, Messaging & Commerce API sunsets |
+| [`Zumpo/mcp-growth-playbooks`](https://github.com/Zumpo/mcp-growth-playbooks) | 26 copy-paste growth, paid ads ROAS, CAPI audit & inbox triage playbooks for Claude Code, Cursor & ChatGPT using Zumpo Hosted MCP |
 
 ---
 
